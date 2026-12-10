@@ -1,0 +1,6 @@
+{
+  "name": "InterviewIQ – Multi-Agent Smart Interview System",
+  "description": "AI-powered multi-agent technical and HR interview platform with PDF resume analysis, adaptive questioning, real-time evaluation, speech and video presentation analysis, and performance analytics.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
