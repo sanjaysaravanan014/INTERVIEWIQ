@@ -35,12 +35,4 @@ An AI-powered mock interview platform with a coordinated multi-agent hiring pane
    ```
    Open [http://localhost:3000](http://localhost:3000).
 
-## Deploy to Render
 
-- **Build Command**: `npm install --legacy-peer-deps && npm run build`
-- **Start Command**: `npx tsx server.ts`
-- **Environment Variables**:
-  - `GEMINI_API_KEY`
-  - `FREE_AI_MODEL=gemini-3.5-flash-lite`
-  - `FREE_FAST_MODEL=gemini-3.5-flash-lite`
-  - `NODE_ENV=production`
